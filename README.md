@@ -2,7 +2,7 @@
 
 An example app using a `SearchView` to filter items in a `RecyclerView` while taking full advantage of item animations!
 
- - **Backwards compatible all the way down to Froyo (Android 2.2, API leve 8)!**
+ - **Backwards compatible all the way down to Gingerbread (Android 2.3, API level 9)!**
  - **Item Animations are supported starting with Honeycomb (Android 3.0, API level 11)!**
  
 [![Build Status](https://travis-ci.org/Wrdlbrnft/Searchable-RecyclerView-Demo.svg?branch=master)](https://travis-ci.org/Wrdlbrnft/Searchable-RecyclerView-Demo)
