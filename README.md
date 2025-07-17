@@ -1,4 +1,4 @@
-# nextjs
+# guide
 
 An example app using a `SearchView` to filter items in a `RecyclerView` while taking full advantage of item animations!
  
